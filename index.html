@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saand Run</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <h1>Saand Run</h1>
+      <p>It's a Saand. Jump over barriers, smash through hay bales with Charge, survive as long as you can.</p>
+    </header>
+    <div class="hud">
+      <span>Score: <strong id="score">0</strong></span>
+      <span>Best: <strong id="best">0</strong></span>
+      <span>Charge: <strong id="charge">READY</strong></span>
+    </div>
+    <canvas id="game" width="760" height="280"></canvas>
+    <div class="controls">
+      <button id="btn-jump" type="button">Jump (Space / ↑)</button>
+      <button id="btn-dash" type="button">Charge (Shift / →)</button>
+      <button id="btn-restart" type="button">Restart (R)</button>
+    </div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
